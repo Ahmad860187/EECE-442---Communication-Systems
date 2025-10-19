@@ -1,6 +1,6 @@
 function [xhat, ck, kvec, mask] = ffs(xt, t, n, T)
     t0  = (t(1) + t(end))/2;
-    tau = t - t0;                       % center time
+    tau = t - t0; 
 
     mask = (tau >= -T/2) & (tau <= T/2);
     ts   = tau(mask);
@@ -24,6 +24,7 @@ function [xhat, ck, kvec, mask] = ffs(xt, t, n, T)
         xhat = xhat + ck(ii) * exp( 1j*2*pi*k*tau/T );
     end
     xhat = real(xhat);
-    xhat = xhat(:).';    % row
-    ck   = ck(:).';      % row
+    xhat = xhat(:).'; 
+    ck   = ck(:).';
 end
+
