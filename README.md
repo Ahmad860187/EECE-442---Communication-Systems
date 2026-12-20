@@ -2,7 +2,7 @@
 
 MATLAB implementations for the EECE 442 (Communication Systems) course project at AUB, fall 2025: sampling and
 reconstruction, Fourier series approximation, uniform and Lloyd-Max quantization, source coding (Huffman and
-LZW), and BER simulations of digital modulation over AWGN and ISI channels. Done in a team of two.
+LZW), and BER simulations of digital modulation over AWGN and ISI channels.
 
 ## What's here
 
@@ -26,8 +26,3 @@ part2_quantization
 The root `run_*` functions take no arguments and plot BER against SNR or Eb/N0. Some of them simulate 10^6
 bits per point, so they take a while. `run_compare_schemes.m` uses `de2bi`, which needs the Communications
 Toolbox.
-
-## Team
-
-- Ahmad Karnib (Ahmad860187): parts 1.1, 1.2, 2 and 3 (sampling, Fourier series, quantization, source coding).
-- koumaira: the modulation, channel coding and equalization scripts at the repository root.
