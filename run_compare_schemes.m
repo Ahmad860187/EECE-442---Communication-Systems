@@ -19,9 +19,6 @@ for k=1:numel(EbN0dB)
   % 16-QAM Gray (simple slicer)
   M=16; b=randi([0 1],N,1); bs=reshape(b,4,[]).';
   I=(2*bs(:,1)-1)*2 + (2*bs(:,2)-1);
-end
-end
-
   Q=(2*bs(:,3)-1)*2 + (2*bs(:,4)-1);
   s16=(I+1j*Q)/sqrt(10);
   n=sqrt(N0/2)*(randn(size(s16))+1j*randn(size(s16))); r=s16+n;
