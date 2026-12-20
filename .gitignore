@@ -1,0 +1,7 @@
+*.asv
+*.m~
+*.autosave
+slprj/
+octave-workspace
+.DS_Store
+Thumbs.db
