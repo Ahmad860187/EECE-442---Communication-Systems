@@ -1,6 +1,6 @@
-# EECE 442 Communication Systems: MATLAB project
+# Communication systems in MATLAB
 
-MATLAB implementations for the EECE 442 (Communication Systems) course project at AUB, fall 2025: sampling and
+MATLAB implementations of the main building blocks of a communication system: sampling and
 reconstruction, Fourier series approximation, uniform and Lloyd-Max quantization, source coding (Huffman and
 LZW), and BER simulations of digital modulation over AWGN and ISI channels.
 
